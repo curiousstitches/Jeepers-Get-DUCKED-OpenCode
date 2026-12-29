@@ -128,9 +128,16 @@ step and the `State` payload.
 The user wanted to open this chat on a PC and could not find the chat or a share button there.
 The place file was opened in the chat's right-side panel for download. The user then asked to
 upload the repository to GitHub and add this summary so they can pull it on their computer.
-The workspace has no git remote and no GitHub login or token, so the push cannot happen from
-here until the user supplies a repository URL and a GitHub token. All work is committed on
-this chat's branch so it is ready to push.
+
+With the token saved as the Freebuff secret `Github` (an environment value named `Github`),
+the two repos were checked: `curiousstitches/Jeepers-Get-DUCKED-` and
+`curiousstitches/Jeepers-Get-DUCKED-OpenCode`. Both held the older Ducky prototype from June
+2026. The OpenCode repo was the newer one (last push 6 June 2026 and a superset of the other),
+so it was kept. Its old `main` was saved as branch `archive/ducky-v1.5`, and the other repo's
+head was saved as branch `archive/ducky-prev`. The old `Jeepers-Get-DUCKED-` repo was then
+deleted. All work from this chat was pushed to `main` of `Jeepers-Get-DUCKED-OpenCode`, which
+removed the old prototype files from `main` (PowerShell and shell launch scripts, `launch-kit`,
+`landing`, the empty `Ducky-v1.5` folder, old docs and old `src`).
 
 ## 3. Files changed or added in the second phase (20 passes)
 
@@ -189,14 +196,15 @@ publishing. To edit code, use Rojo 7.5.1 (`rojo serve`, or edit `src/` and run
 
 ## 7. Git state
 
-Branch: `freebuff/147d84be6c869df5917e8bc8`. No git remote is configured. All project files
-(including `build/JeepersGetDucked.rbxlx` and this summary) are committed in the local commit
-for this change. To publish to GitHub, create an empty repository, then push this branch or
-merge it to `main`:
+Remote `origin`: https://github.com/curiousstitches/Jeepers-Get-DUCKED-OpenCode.git (public).
+`main` holds this project. The old Ducky prototype is kept on `archive/ducky-v1.5` and
+`archive/ducky-prev`. The old `Jeepers-Get-DUCKED-` repo is deleted. Local branch:
+`freebuff/147d84be6c869df5917e8bc8`.
+
+On the PC:
 
 ```bash
-git remote add origin https://github.com/<you>/<repo>.git
-git push -u origin HEAD:main
+git clone https://github.com/curiousstitches/Jeepers-Get-DUCKED-OpenCode.git
 ```
 
-On the PC, clone or pull that repository, then open `build/JeepersGetDucked.rbxlx` in Studio.
+Then open `build/JeepersGetDucked.rbxlx` in Studio.

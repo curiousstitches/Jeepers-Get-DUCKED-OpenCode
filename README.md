@@ -4,10 +4,11 @@ A duck-collecting, crate-smashing, jeep-racing pet simulator prototype for Roblo
 
 **Tagline:** Hatch. Smash. Race. Rule the pond.
 
-Built from scratch in Luau with a Rojo project and a ready-to-open Roblox place file. The old
-`curiousstitches/Jeepers-Get-DUCKED-` repo was used only as a reference for its Rojo folder
-mapping, remote-folder idea, memory-mode saving idea and shop-ID config idea. No old code or
-assets were copied.
+Built from scratch in Luau with a Rojo project and a ready-to-open Roblox place file. The
+project lives at https://github.com/curiousstitches/Jeepers-Get-DUCKED-OpenCode. The earlier
+Ducky prototype is kept on the `archive/ducky-v1.5` and `archive/ducky-prev` branches and was
+used only as a reference for its Rojo folder mapping, remote-folder idea, memory-mode saving
+idea and shop-ID config idea. No old code or assets were copied.
 
 ## Start here
 
